@@ -1,145 +1,38 @@
+cd ~/FinOOps-Website
+wget "https://i.postimg.cc/SQ898YWR/Neeraj-Singh-photo-Copy.jpg" -O profile.jpg
+cat > Dockerfile << 'DOCKER_EOF'
+FROM nginx:latest
+COPY index.html /usr/share/nginx/html/index.html
+COPY profile.jpg /usr/share/nginx/html/profile.jpg
+EXPOSE 80
+DOCKER_EOF
+cat > README.md << 'README_EOF'
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B2A,35:172554,70:312E81,100:0891B2&height=240&section=header&text=NEERAJ%20SINGH&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=FINANCE%20%7C%20FINOPS%20%7C%20CLOUD%20%7C%20DEVOPS&descSize=17&descAlignY=65&animation=fadeIn" width="100%"/>
-
-<br/>
-
-<img src="./profile.jpg" width="155" height="155" style="border-radius:50%;" alt="Neeraj Singh"/>
-
 # Neeraj Singh
+### FinOps | DevOps | Cloud | Finance Consultant
 
-### Cloud • FinOps • DevOps • Finance
+**Finance + Cloud + Security = Smart Business**
 
-**Connecting Financial Intelligence with Cloud Technology.**
+[Live](https://img.shields.io/badge/Live-Demo-6366F1?style=for-the-badge)
+[Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker)
+[Nginx](https://img.shields.io/badge/Nginx-Server-009639?style=for-the-badge&logo=nginx)
 
-Building a bridge between financial operations, cloud infrastructure and automation.
-
-<br/>
-
-<a href="https://github.com/NeerajSingh-DevOps">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/NeerajSingh-DevOps/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://www.youtube.com/@NeerajSingh-DevOps">
-<img src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=NeerajSingh-DevOps&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
+[🌐 View Live Website](https://neerajsingh-devops.github.io/finops-website/)
 
 </div>
 
 ---
 
-<h2 align="center">✦ WHO AM I? ✦</h2>
+## Project Overview - Deep Detail Me
 
-I'm Neeraj Singh, a professional with a background in Finance Operations and a strong focus on Cloud, DevOps and Infrastructure Automation.
+Ye project sirf ek website nahi hai, ye meri poori professional journey hai - ek hi link me. Maine apne 7+ saal ke experience ko is website me dala hai: 5 Saal Finance - US GAAP, FP&A, R2R, O2C, P2P - US / UK clients ke liye kaam kiya. 2 Saal Cloud & DevOps - Genpact me 【entity-Azure¦canonical_name=Azure】, Terraform, Docker, Kubernetes par kaam kiya.
 
-My professional journey brings together three powerful domains:
+**Problem:** Client ko samjhana mushkil tha ki main Finance bhi janta hu aur Cloud bhi.
+**Solution:** Ek aisi website jisme client khud dekh sake - Main kya karta hu, Kitna paisa bacha sakta hu, Meri pricing kya hai, Mujhse WhatsApp par turant baat kaise kare.
 
-<table>
-<tr>
-<td width="33%" align="center">
-
-### 💰 FINANCE
-
-Financial Operations
-
-US GAAP
-
-R2R | O2C | P2P
-
-Financial Reporting
-
-</td>
-<td width="33%" align="center">
-
-### ☁️ CLOUD
-
-Microsoft Azure
-
-Cloud Infrastructure
-
-Terraform
-
-Cloud Operations
-
-</td>
-<td width="33%" align="center">
-
-### ⚙️ DEVOPS
-
-Docker
-
-CI/CD
-
-Git & GitHub
-
-Linux & Automation
-
-</td>
-</tr>
-</table>
-
-**My Philosophy**
-
-> Technology creates possibilities. Financial intelligence creates direction. Automation creates efficiency.
+> **Goal:** Ek link = Poora Introduction + Poora Business Proposal
 
 ---
 
-<h2 align="center">✦ MY TECHNOLOGY UNIVERSE ✦</h2>
-
-### ☁️ Cloud & Infrastructure
-
-<p>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Infrastructure_as_Code-2563EB?style=flat-square"/>
-</p>
-
-### ⚙️ DevOps & CI/CD
-
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-</p>
-
-### 🔍 Code Quality & Security
-
-<p>
-<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloud_Security-DC2626?style=flat-square"/>
-</p>
-
-### 💻 Development
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-</p>
-
----
-
-<h2 align="center">✦ HOW I THINK ABOUT DEVOPS ✦</h2>
-
-### Application Delivery Architecture
-
-```mermaid
-flowchart TD
-
-A["👨‍💻 Developer"] --> B["GitHub Repository"]
-
-B --> C["Azure DevOps CI/CD"]
-
-C --> D["Application Build"]
-
-D --> E["SonarQube Analysis"]
-
-E --> F["Docker Image Build"]
+## How It Works - DevOps First
